@@ -1,0 +1,16 @@
+{
+	"name": "web-component-text-truncate",
+	"version": "1.0.0",
+	"description": "A custom web component for truncating multi-line text using CSS line clamping, configurable via the number of lines to display.",
+	"main": "text-truncate.js",
+	"keywords": [
+		"web component",
+		"truncate",
+		"text",
+		"line clamp",
+		"custom element"
+	],
+	"author": "gabrielceh",
+	"license": "MIT",
+	"type": "module"
+}
