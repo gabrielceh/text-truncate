@@ -13,6 +13,14 @@ A lightweight and reusable **Web Component** for truncating text to a specific n
 
 ---
 
+## Installation
+
+```bash
+  npm i web-component-text-truncate
+```
+
+---
+
 ## Usage
 
 ```html
